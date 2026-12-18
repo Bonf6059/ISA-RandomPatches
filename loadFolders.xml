@@ -5,17 +5,17 @@
 		<li IfModActive="Ludeon.RimWorld.Ideology">Mods/Ideology</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Mods/Odyssey</li>
 		<li IfModActive="Erin.Shisune">Mods/Erins/Shisune</li>
-		<!--<li IfModActive="CAMPINGTENT">Mods/CampingTent</li>-->
+		<li IfModNotActive="BiomesTeam.BiomesCaverns">Mods/BiomesCaverns</li>
 		<li IfModNotActive="ISA.Medieval">Mods/ISA_Medieval/NotLoaded</li>
 		<!--<li IfModActiveAll=","</li>-->
 	</v1.6>
 	<v1.7>
 		<li>/</li>
-		<!--<li>1.6</li>-->	
+		<!--<li>1.7</li>-->	
 		<li IfModActive="Ludeon.RimWorld.Ideology">Mods/Ideology</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Mods/Odyssey</li>
 		<li IfModActive="Erin.Shisune">Mods/Erins/Shisune</li>
-		<!--<li IfModActive="CAMPINGTENT">Mods/CampingTent</li>-->
+		<li IfModNotActive="BiomesTeam.BiomesCaverns">Mods/BiomesCaverns</li>
 		<li IfModNotActive="ISA.Medieval">Mods/ISA_Medieval/NotLoaded</li>
 		<!--<li IfModActiveAll=","</li>-->
 	</v1.7>
