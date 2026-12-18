@@ -24,6 +24,7 @@
 		<tradeTags>
 			<li>AnimalFighter</li>
 			<li>AnimalUncommon</li>
+			<li>ISA_AnimalMega</li>
 		</tradeTags>
 		<tools>
 			<li>
@@ -265,6 +266,7 @@
 		<tradeTags>
 			<li>AnimalUncommon</li>
 			<li>AnimalFighter</li>
+			<li>ISA_AnimalMega</li>
 		</tradeTags>
 	</ThingDef>
 
@@ -436,6 +438,7 @@
 		</tools>
 		<tradeTags>
 			<li>AnimalUncommon</li>
+			<li>ISA_AnimalMega</li>
 		</tradeTags>
 	</ThingDef>
 
