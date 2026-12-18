@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
+<!-- Currently this isn't being used, it is a planned feature in case it can be usefull-->
+	
   <ThingDef Abstract="True" Name="ISA_EggFertExtreme" ParentName="EggBase" >
 	<tickerType>Normal</tickerType>
 	<ingestible>
