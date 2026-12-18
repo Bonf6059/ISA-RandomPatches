@@ -6,6 +6,7 @@ This is a mod dedicated to patching the vanilla game and various mods for person
 - New traders (Book orbital trader, grocery trader and basic stuff trader like foods and clothes)
 - Boomrat produce little amount of chemfuel and is easier to tame
 - Smoothed stone is now worthless
+- New trader called arctic barterer with 0 or very little silver, commonality 1 instead of 3 with a bunch of animals but little food and clothes, as if it was a random herder willing to barter
   
 # Old updates
 
