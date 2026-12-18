@@ -20,6 +20,13 @@
 			<meatLabel>molebear meat</meatLabel>
 			<manhunterOnTameFailChance>0.10</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.40</manhunterOnDamageChance>
+			<wildBiomes>
+				<Tundra>0.05</Tundra>
+				<BorealForest>0.07</BorealForest>
+				<Desert>0.1</Desert>
+				<ExtremeDesert>0.07</ExtremeDesert>
+				<GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">0.05</GlacialPlain>
+			</wildBiomes>
 		</race>
 		<tradeTags>
 			<li>AnimalFighter</li>
@@ -198,6 +205,13 @@
 			<soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
 			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
 			<soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
+			<wildBiomes>
+				<Tundra>0.1</Tundra>
+				<BorealForest>0.07</BorealForest>
+				<Desert>0.05</Desert>
+				<ExtremeDesert>0.03</ExtremeDesert>
+				<GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">0.05</GlacialPlain>
+			</wildBiomes>
 		</race>
 		<tools>
 			<li>
@@ -378,6 +392,12 @@
 				<li>(0.0, 0, 0.27)</li>
 				<li>(-0.23, 0, 0.27)</li>
 			</headPosPerRotation>
+			<wildBiomes>
+				<Tundra>0.3</Tundra>
+				<BorealForest>0.3</BorealForest>
+				<IceSheet>0.5</IceSheet>
+				<GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">1</GlacialPlain>
+			</wildBiomes>
 		</race>
 		<comps>
 			<li Class="CompProperties_EggLayer">
