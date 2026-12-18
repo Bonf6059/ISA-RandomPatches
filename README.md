@@ -9,6 +9,13 @@ This is a mod dedicated to patching the vanilla game and various mods for person
   
 # Old updates
 
+18/12/2026
+- Added 3 new creatures that can be bought by the megafauna traders
+    
+      - Megabat
+      - Molebear
+      - GlarralPenguin
+
 25/11/2026
 - Increased commonality for all megafuana
 - Added megafauna traders
