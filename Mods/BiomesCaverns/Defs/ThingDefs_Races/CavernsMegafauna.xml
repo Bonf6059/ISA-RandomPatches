@@ -178,7 +178,7 @@
 			<lifeExpectancy>9</lifeExpectancy>
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.7</manhunterOnDamageChance>
-			<body>Monkey</body>
+			<!--<body>Monkey</body>-->
 			<gestationPeriodDays>10</gestationPeriodDays>
 			<litterSizeCurve>
 				<points>
@@ -188,20 +188,6 @@
 					<li>(2.4, 0)</li>
 				</points>
 			</litterSizeCurve>
-			<lifeStageAges>
-				<li>
-					<def>AnimalBaby</def>
-					<minAge>0</minAge>
-				</li>
-				<li>
-					<def>AnimalJuvenile</def>
-					<minAge>0.22</minAge>
-				</li>
-				<li>
-					<def>AnimalAdult</def>
-					<minAge>0.5</minAge>
-				</li>
-			</lifeStageAges>
 			<soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
 			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
 			<soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
@@ -221,7 +207,7 @@
 				</capacities>
 				<power>24</power>
 				<cooldownTime>2</cooldownTime>
-				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+				<linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
@@ -238,7 +224,7 @@
 				</capacities>
 				<power>24</power>
 				<cooldownTime>2</cooldownTime>
-				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+				<linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
