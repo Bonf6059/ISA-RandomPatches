@@ -390,9 +390,9 @@
 				<eggFertilizedDef>ISA_EggGlarralPenguinFertilized</eggFertilizedDef>
 				<eggUnfertilizedDef>ISA_EggGlarralPenguinUnfertilized</eggUnfertilizedDef>
 				<eggFertilizationCountMax>1</eggFertilizationCountMax>
-				<eggLayIntervalDays>3.33</eggLayIntervalDays>
+				<eggLayIntervalDays>2</eggLayIntervalDays>
 				<eggProgressUnfertilizedMax>1</eggProgressUnfertilizedMax>
-				<eggCountRange>1</eggCountRange>
+				<eggCountRange>1~2</eggCountRange>
 			</li>
 		</comps>
 		<tools>
