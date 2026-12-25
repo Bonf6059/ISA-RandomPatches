@@ -463,7 +463,7 @@
 					<shaderType>CutoutComplex</shaderType>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Pawn/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
+					<texPath>Things/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -478,7 +478,7 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Pawn/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
+					<texPath>Things/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -493,7 +493,7 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Pawn/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
+					<texPath>Things/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
