@@ -82,7 +82,7 @@
 						<xpath>/Defs/ThingDef[defName="Megasloth"]/comps</xpath>
 						<value>
    							<li Class="CompProperties_Milkable">
-   								<milkDef>SivatheriumMilk</milkDef>
+   								<milkDef>Milk</milkDef>
    								<milkIntervalDays>10</milkIntervalDays>
    								<milkAmount>20</milkAmount>
    							</li>
