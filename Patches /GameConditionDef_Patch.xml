@@ -3,13 +3,7 @@
     <Operation Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationAdd">
-          <xpath>/Defs/GameConditionDef[defName="HeatWave"]</xpath>
-          <value>
-            <canBePermanent>true</canBePermanent>
-          </value>
-        </li>
-        <li Class="PatchOperationAdd">
-          <xpath>/Defs/GameConditionDef[defName="ColdSnap"]</xpath>
+          <xpath>/Defs/GameConditionDef[defName="HeatWave" or defName="ColdSnap"]</xpath>
           <value>
             <canBePermanent>true</canBePermanent>
           </value>
