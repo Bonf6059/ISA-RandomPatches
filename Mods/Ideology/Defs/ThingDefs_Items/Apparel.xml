@@ -68,12 +68,12 @@
     <label>broken visage mask</label>
     <description>A hard facial mask that resembles a stylized face. It has some missing pieces, it may be a stylistic choice or it may be because of something else...</description>
     <graphicData>
-      <texPath>Pawn/Humanlike/ApparelStyles/VisageMaskBroken/VM_Broken</texPath>
+      <texPath>Things/Pawn/Humanlike/ApparelStyles/VisageMaskBroken/VM_Broken</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <apparel>
     <wornGraphicPaths>
-        <li>Pawn/Humanlike/ApparelStyles/VisageMaskBroken/VM_Broken</li>
+        <li>Things/Pawn/Humanlike/ApparelStyles/VisageMaskBroken/VM_Broken</li>
       <!--  <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskB</li>
         <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskC</li>-->
       </wornGraphicPaths>  
@@ -89,12 +89,12 @@
     <label>elegant visage mask</label>
     <description>A soft facial mask that is used to hide the wearer identity during mundane activity like royal balls. Because of this it became so popular that commoners also started using it for their own parties. Usually they are made out of expensive fabrics decorated with gold and precious stones, each with their own meaning; the less expensive versione is made only with fabric.</description>
     <graphicData>
-      <texPath>Pawn/Humanlike/ApparelStyles/VisageMaskElegant/VM_Elegant</texPath>
+      <texPath>Things/Pawn/Humanlike/ApparelStyles/VisageMaskElegant/VM_Elegant</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <apparel>
     <wornGraphicPaths>
-        <li>Pawn/Humanlike/ApparelStyles/VisageMaskElegant/VM_Elegant</li>
+        <li>Things/Pawn/Humanlike/ApparelStyles/VisageMaskElegant/VM_Elegant</li>
       <!--  <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskB</li>
         <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskC</li>-->
       </wornGraphicPaths>  
@@ -114,12 +114,12 @@
     <label>fox visage mask</label>
     <description>A hard facial mask that resembles a stylized face of an animal. Some tribal faction use it during their ceremony, but it has become more widely available after the empire started "integrating" smaller factions.</description>
     <graphicData>
-      <texPath>Pawn/Humanlike/ApparelStyles/VisageMaskFox/VM_Fox</texPath>
+      <texPath>Things/Pawn/Humanlike/ApparelStyles/VisageMaskFox/VM_Fox</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <apparel>
     <wornGraphicPaths>
-        <li>Pawn/Humanlike/ApparelStyles/VisageMaskFox/VM_Fox</li>
+        <li>Things/Pawn/Humanlike/ApparelStyles/VisageMaskFox/VM_Fox</li>
       <!--  <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskB</li>
         <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskC</li>-->
       </wornGraphicPaths>  
@@ -135,12 +135,12 @@
     <label>morbid visage mask</label>
     <description>A hard facial mask that is used to hide the wearer identity. There are roumors that it became popular between assasins because it looked elegant enough for royal balls letting them get near their target without needing the expensive materials.</description>
     <graphicData>
-      <texPath>Pawn/Humanlike/ApparelStyles/VisageMaskMorbid/VM_Morbid</texPath>
+      <texPath>Things/Pawn/Humanlike/ApparelStyles/VisageMaskMorbid/VM_Morbid</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <apparel>
     <wornGraphicPaths>
-        <li>Pawn/Humanlike/ApparelStyles/VisageMaskMorbid/VM_Morbid</li>
+        <li>Things/Pawn/Humanlike/ApparelStyles/VisageMaskMorbid/VM_Morbid</li>
       <!--  <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskB</li>
         <li>Things/Pawn/Humanlike/Apparel/VisageMask/VisageMaskC</li>-->
       </wornGraphicPaths>  
