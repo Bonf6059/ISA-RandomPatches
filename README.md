@@ -8,6 +8,10 @@ This is a mod dedicated to patching the vanilla game and various mods for person
   
 # Old updates
 
+28/12/2026
+- Removed all megafauna and creatures in general, I made a new mod for them "ISA-Extinct"
+- Made several core animals, pack animals for caravans 
+
 18/12/2026
 - Added 3 new creatures that can be bought by the megafauna traders
     
