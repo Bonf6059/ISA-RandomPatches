@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+<!-- Cow Feratypes -->
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Cow"]/animalGenes</xpath>
+		<value>
+			<animalGenes>
+			  <li>VRE_AverageVitality</li>
+			  <li>VRE_AverageSpeed</li>
+			  <li>VRE_AverageWildness</li>
+			  <li>VRE_AverageMetabolism</li>
+			  <li>VRE_AverageBuild</li>
+			  <li>VRE_AverageIntelligence</li>
+			  <li>VRE_AverageMilk</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_CowAngus"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_Slow</li>
+		  	<li>VRE_AverageWildness</li>
+			  <li>VRE_AverageMetabolism</li>
+			  <li>VRE_Hulking</li>
+		  	<li>VRE_ObliviousIntelligence</li>		
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_CowDairy"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+	  		<li>VRE_PoorVitality</li>
+	  		<li>VRE_AverageSpeed</li>
+	  		<li>VRE_AverageWildness</li>
+	  		<li>VRE_FastMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>	
+	  		<li>VRE_BountifulMilk</li>
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_CowWooly"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+		  	<li>VRE_AverageWildness</li>
+		  	<li>VRE_AverageMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_LuxuriantWool</li>
+	  		<li>VRE_DryMilk</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_CowJersey"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+		  	<li>VRE_Compliant</li>
+	  		<li>VRE_VeryFastMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+	  		<li>VRE_IntermediateIntelligence</li>
+	  		<li>VRE_AbundantMilk</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_CowZebu"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+	  		<li>VRE_AverageVitality</li>
+	  		<li>VRE_Fast</li>
+	  		<li>VRE_Wild</li>
+	  		<li>VRE_VerySlowMetabolism</li>
+	  		<li>VRE_Lean</li>
+	  		<li>VRE_AverageIntelligence</li>
+		  	<li>VRE_AverageMilk</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Bison"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_PerfectVitality</li>
+		  	<li>VRE_VerySlow</li>
+		  	<li>VRE_Wild</li>
+		  	<li>VRE_AverageMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+		  	<li>VRE_AverageIntelligence</li>
+		  	<li>VRE_AverageWool</li>	
+		  	<li>VRE_AveragePackCapacity</li>			
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Yak"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+  			<li>VRE_GoodVitality</li>
+  			<li>VRE_AverageSpeed</li>
+  			<li>VRE_Docile</li>
+  			<li>VRE_AverageMetabolism</li>
+  			<li>VRE_AverageBuild</li>
+  			<li>VRE_ObliviousIntelligence</li>
+	  		<li>VRE_DryMilk</li>
+	  		<li>VRE_AveragePackCapacity</li>
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Muffalo"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+		  	<li>VRE_AverageWildness</li>
+	  		<li>VRE_AverageMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+		  	<li>VRE_ObliviousIntelligence</li>
+		  	<li>VRE_ThickWool</li>
+		  	<li>VRE_MeagerMilk</li>
+		  	<li>VRE_AveragePackCapacity</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <!-- Horse Feratypes -->
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Horse"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+	  		<li>VRE_AverageVitality</li>
+	  		<li>VRE_AverageSpeed</li>
+		  	<li>VRE_AverageWildness</li>
+		  	<li>VRE_AverageMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+		  	<li>VRE_AverageIntelligence</li>
+		  	<li>VRE_AveragePackCapacity</li>	
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_HorseArabian"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_VeryFast</li>
+	  		<li>VRE_Compliant</li>
+	  		<li>VRE_VeryFastMetabolism</li>
+	  		<li>VRE_Lean</li>
+		  	<li>VRE_IntermediateIntelligence</li>
+		  	<li>VRE_LowPackCapacity</li>	
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_HorseDraft"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_VerySlow</li>
+		  	<li>VRE_AverageWildness</li>
+		  	<li>VRE_VeryFastMetabolism</li>
+		  	<li>VRE_Bulky</li>
+		  	<li>VRE_ObliviousIntelligence</li>
+		  	<li>VRE_SuperPackAnimal</li>	
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_HorseKonik"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+	  		<li>VRE_PerfectVitality</li>
+	  		<li>VRE_Slow</li>
+	  		<li>VRE_Unruly</li>
+			  <li>VRE_VerySlowMetabolism</li>
+			  <li>VRE_Bulky</li>
+		  	<li>VRE_AverageIntelligence</li>
+		  	<li>VRE_LowPackCapacity</li>	
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Donkey"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+			  <li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+	  	  <li>VRE_Compliant</li>
+		  	<li>VRE_AverageMetabolism</li>
+	  		<li>VRE_Lean</li>
+  			<li>VRE_AverageIntelligence</li>
+  			<li>VRE_HighPackCapacity</li>	
+  		</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Mule"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+			  <li>VRE_GoodVitality</li>
+			  <li>VRE_Slow</li>
+			  <li>VRE_Docile</li>
+			  <li>VRE_AverageMetabolism</li>
+			  <li>VRE_AverageBuild</li>
+			  <li>VRE_AverageIntelligence</li>
+			  <li>VRE_HighPackCapacity</li>	
+	    	<li>VRE_Infertile</li>
+  		</animalGenes>
+		</value>
+	</Operation>
+
+<!-- Pig Feratypes -->
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Pig"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+	  		<li>VRE_AverageVitality</li>
+  			<li>VRE_AverageSpeed</li>
+   			<li>VRE_AverageWildness</li>
+		  	<li>VRE_AverageMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+  			<li>VRE_AverageIntelligence</li>
+			  <li>VRE_AverageLitters</li>
+		  	<li>VRE_AverageBaconYield</li>
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_WildPig"]/animalGenes</xpath>
+		<value>
+  		<animalGenes>
+	  		<li>VRE_PerfectVitality</li>
+		  	<li>VRE_VeryFast</li>
+			  <li>VRE_Wild</li>
+			  <li>VRE_VerySlowMetabolism</li>
+			  <li>VRE_AverageBuild</li>
+			  <li>VRE_AverageIntelligence</li>
+			  <li>VRE_ScantLitters</li>
+			  <li>VRE_MinimalBaconYield</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_IberianPig"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+	  		<li>VRE_AverageVitality</li>
+  			<li>VRE_AverageSpeed</li>
+	  		<li>VRE_Unruly</li>
+	  		<li>VRE_VerySlowMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_ScantLitters</li>
+	  		<li>VRE_AverageBaconYield</li>
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_DurocPig"]/animalGenes</xpath>
+		<value>
+  		<animalGenes>
+  			<li>VRE_AverageVitality</li>
+  			<li>VRE_Slow</li>
+	  		<li>VRE_Compliant</li>
+  			<li>VRE_VeryFastMetabolism</li>
+  			<li>VRE_AverageBuild</li>
+  			<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_ScantLitters</li>
+  			<li>VRE_MaximumBaconYield</li>
+  		</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_BerkshirePig"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+		  	<li>VRE_Compliant</li>
+	  		<li>VRE_VeryFastMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+	  		<li>VRE_IntermediateIntelligence</li>
+	  		<li>VRE_AbundantMilk</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <!-- Sheep Feratypes -->
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Sheep"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+		  	<li>VRE_AverageWildness</li>
+		  	<li>VRE_AverageMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+			  <li>VRE_AverageIntelligence</li>
+			  <li>VRE_AverageWool</li>	
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_MerinoSheep"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+	  		<li>VRE_PoorVitality</li>
+	  		<li>VRE_Slow</li>
+  			<li>VRE_Docile</li>
+	  		<li>VRE_AverageMetabolism</li>
+		  	<li>VRE_Skeletal</li>
+			  <li>VRE_AverageIntelligence</li>
+			  <li>VRE_LuxuriantWool</li>	
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_DorperSheep"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+	  		<li>VRE_AverageVitality</li>
+	  		<li>VRE_Slow</li>
+		  	<li>VRE_AverageWildness</li>
+		  	<li>VRE_VeryFastMetabolism</li>
+		  	<li>VRE_Hulking</li>
+		  	<li>VRE_AverageIntelligence</li>
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_DairySheep"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+	  		<li>VRE_PoorVitality</li>
+	  		<li>VRE_AverageSpeed</li>
+	  		<li>VRE_AverageWildness</li>
+	  		<li>VRE_FastMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_AverageWool</li>	
+		  	<li>VRE_AbundantMilk</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_ShaggySheep"]/animalGenes</xpath>
+		<value>
+	  	<animalGenes>
+  			<li>VRE_GoodVitality</li>
+  			<li>VRE_Slow</li>
+  			<li>VRE_AverageWildness</li>
+  			<li>VRE_AverageMetabolism</li>
+  			<li>VRE_Bulky</li>
+  			<li>VRE_AverageIntelligence</li>
+  			<li>VRE_SparseWool</li>	
+  		</animalGenes>
+		</value>
+	</Operation>
+  
+<!-- Misc Feratypes -->
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Alpaca"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+		  	<li>VRE_AverageVitality</li>
+		  	<li>VRE_AverageSpeed</li>
+		  	<li>VRE_AverageSize</li>
+		  	<li>VRE_AverageCleanliness</li>
+		  	<li>VRE_AverageWildness</li>
+		  	<li>VRE_AverageMetabolism</li>
+		  	<li>VRE_AverageBuild</li>
+		  	<li>VRE_AverageIntelligence</li>
+		  	<li>VRE_AverageWool</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Cassowary" or defName="VRE_Chicken" or defName="VRE_Duck" or defName="VRE_Emu" or defName="VRE_Ostrich" or defName="VRE_Goose" or defName="VRE_Turkey"]/animalGenes</xpath>
+		<value>
+	    <animalGenes>
+	  		<li>VRE_AverageVitality</li>
+	  		<li>VRE_AverageSpeed</li>
+	  		<li>VRE_AverageWildness</li>
+	  		<li>VRE_AverageMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_AverageEggYield</li>
+		  </animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Dromedary"]/animalGenes</xpath>
+		<value>
+  		<animalGenes>
+	  		<li>VRE_AverageVitality</li>
+  			<li>VRE_AverageSpeed</li>
+	  		<li>VRE_AverageWildness</li>
+	  		<li>VRE_AverageMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_AverageMilk</li>
+	  		<li>VRE_AveragePackCapacity</li>
+	  	</animalGenes>
+		</value>
+	</Operation>
+
+  <Operation Class="PatchOperationReplace">
+		<xpath>Defs/VEF.AnimalGenes.FeratypeDef[defName="VRE_Goat" or defName="VRE_Boomalope"]/animalGenes</xpath>
+		<value>
+		  <animalGenes>
+	  		<li>VRE_AverageVitality</li>
+  			<li>VRE_AverageSpeed</li>
+  			<li>VRE_AverageWildness</li>
+	  		<li>VRE_AverageMetabolism</li>
+	  		<li>VRE_AverageBuild</li>
+	  		<li>VRE_AverageIntelligence</li>
+	  		<li>VRE_AverageMilk</li>
+	   	</animalGenes>
+		</value>
+	</Operation>
+
+</Patch>
