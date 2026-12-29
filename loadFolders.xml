@@ -17,6 +17,7 @@
 		<li IfModActive="Ludeon.RimWorld.Ideology">Mods/Ideology</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Mods/Odyssey</li>
 		<li IfModActive="Erin.Shisune">Mods/Erins/Shisune</li>
+		<li IfModActive="vanillaexpanded.ranching">Mods/VanillaRanchingExpanded</li>
 		<li IfModNotActive="ISA.Medieval">Mods/ISA_Medieval/NotLoaded</li>
 		<!--<li IfModActiveAll=","</li>-->
 		
